@@ -9,7 +9,7 @@
 - Bài thực hành: TH01 - Giao diện ứng dụng ghi chú đa màn hình
 - Tên ứng dụng: MY DIARY
 - GitHub: [dianh2456](https://github.com/dianh2456)
-- Repository: 
+- Repository: https://github.com/dianh2456/TH01-MyDiary-DuyAnh
 
 ## 2. Giới thiệu bài thực hành
 
